@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto de Vida - Daniel Felipe García Castañeda</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1 id="titulo">Proyecto de Vida</h1>
+    <button id="idioma-btn">English</button>
+  </header>
+
+  <!-- SECCIÓN INICIO -->
+  <section id="inicio">
+    <div class="foto-perfil">
+      <img src="foto de daniel.jpg" alt="Foto de Daniel Felipe García Castañeda">
+    </div>
+    <div class="presentacion">
+      <h2 class="es">Hola, soy Daniel Felipe García Castañeda</h2>
+      <h2 class="en" style="display:none;">Hi, I'm Daniel Felipe García Castañeda</h2>
+
+      <p class="es">Soy una persona apasionada por la ciencia, la tecnología y el bienestar humano. Me motiva aprender cómo la ingeniería puede mejorar la vida de las personas.</p>
+      <p class="en" style="display:none;">I’m passionate about science, technology, and human well-being. I’m motivated by learning how engineering can improve people’s lives.</p>
+    </div>
+  </section>
+
+  <main>
+    <!-- PLAN A -->
+    <section id="planA">
+      <h2 class="es">Plan A: Ingeniería Biomédica</h2>
+      <h2 class="en" style="display:none;">Plan A: Biomedical Engineering</h2>
+
+      <p class="es">Mi objetivo principal es estudiar Ingeniería Biomédica y especializarme en el área de prótesis. Me interesa combinar la tecnología con la medicina para ayudar a mejorar la movilidad y calidad de vida de las personas.</p>
+      <p class="en" style="display:none;">My main goal is to study Biomedical Engineering and specialize in prosthetics. I want to combine technology and medicine to help improve people’s mobility and quality of life.</p>
+
+      <div class="botones-plan">
+        <a href="https://www.canva.com/design/DAG0xP9HCLs/sGBlf_-Cv5LiQcfJx2bHNg/view?utm_content=DAG0xP9HCLs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8b5896cd34" target="_blank" class="boton">Ver infografía</a>
+        <button class="boton" onclick="mostrarEtica('A')">Ética Profesional</button>
+      </div>
+    </section>
+
+    <!-- PLAN B -->
+    <section id="planB">
+      <h2 class="es">Plan B: Cirujano (Neurocirujano)</h2>
+      <h2 class="en" style="display:none;">Plan B: Surgeon (Neurosurgeon)</h2>
+
+      <p class="es">Como segunda opción, me gustaría ser neurocirujano, ya que me apasiona la medicina y el poder ayudar directamente a las personas a recuperar su salud.</p>
+      <p class="en" style="display:none;">As a second option, I would like to become a neurosurgeon because I am passionate about medicine and helping people directly recover their health.</p>
+
+      <div class="botones-plan">
+        <a href="https://www.canva.com/design/DAG4VdopUBI/hIYqQvmCbmfp_Y4A9H-E1A/view?utm_content=DAG4VdopUBI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h93cc25998d" target="_blank" class="boton">Ver infografía</a>
+        <button class="boton" onclick="mostrarEtica('B')">Ética Profesional</button>
+      </div>
+    </section>
+
+    <!-- SECCIÓN ÉTICA PROFESIONAL -->
+    <section id="etica" style="display:none;">
+      <h2 id="tituloEtica"></h2>
+      <div id="textoEtica"></div>
+      <button id="volver-btn" class="boton" onclick="volver()">Volver</button>
+    </section>
+
+    <!-- RECURSOS -->
+    <section id="recursos">
+      <h2 class="es">Recursos Interactivos</h2>
+      <h2 class="en" style="display:none;">Interactive Resources</h2>
+
+      <div class="links">
+        <a href="https://open.spotify.com/show/6OANF5sGaGyT3PbWWZCg74?si=BMAn3ISkTEOeY4lU8WxlBQ" target="_blank" class="boton">Podcast</a>
+        <a href="https://view.genially.com/69124d69cbb9fa34b65357ef/interactive-content-breakout-misterio" target="_blank" class="boton">Juego Interactivo</a>
+        <a href="https://www.canva.com/design/DAG4VqVG5cc/zhrBFy4CuIHQhH9lh7raPg/view?utm_content=DAG4VqVG5cc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h58ca47c978" target="_blank" class="boton">Infografía Personal</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Daniel Felipe García Castañeda 1102</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
